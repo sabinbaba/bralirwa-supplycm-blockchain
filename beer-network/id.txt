@@ -1,0 +1,16 @@
+└─$ # ── STEP 6: Get the package ID ────────────────────────────────
+export CORE_PEER_LOCALMSPID=SupplierMSP
+export CORE_PEER_MSPCONFIGPATH=$PWD/organizations/peerOrganizations/supplier.example.com/users/Admin@supplier.example.com/msp
+export CORE_PEER_ADDRESS=localhost:7051
+
+peer lifecycle chaincode queryinstalled
+Installed chaincodes on peer:
+Package ID: beer-supply-chain_1.0:197b125a6c10d8718f7d055d58d9fd18b715cc0847f3d99b65f618749d05cc92, Label: beer-supply-chain_1.0
+                                                                                                                                             
+(base) ┌──(baba㉿Baba)-[~/Desktop/beer-network]
+└─$ 
+
+=============================================================================
+
+
+
